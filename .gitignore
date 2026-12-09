@@ -1,0 +1,34 @@
+# MIRIAD data must not be redistributed (MIRIAD Data Use Agreement, term 2)
+data/raw/
+data/templates/
+data/processed/*
+!data/processed/.gitkeep
+*.nii
+*.nii.gz
+*.npy
+*.npz
+*.sqlite
+*.db
+# per-subject outputs stay local; only group-level tables go in results/public/
+results/*
+!results/public/
+# figures showing individual participants' images stay local
+figures/private/
+
+# model weights
+models/*
+!models/.gitkeep
+*.pt
+*.pth
+
+# python / tooling
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.vscode/
+*.log
+.streamlit/secrets.toml
+
+# local run logs
+logs/
