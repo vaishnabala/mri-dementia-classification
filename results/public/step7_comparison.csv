@@ -1,0 +1,9 @@
+model,kind,level,n_units,auc,ci_low,ci_high,auc_per_repeat_mean,auc_per_repeat_sd,brier,sensitivity,specificity,balanced_accuracy,auc_diff_vs_rigorous,diff_vs_rigorous_ci_low,diff_vs_rigorous_ci_high,diff_vs_rigorous_p,auc_diff_vs_baseline,diff_vs_baseline_ci_low,diff_vs_baseline_ci_high,diff_vs_baseline_p
+Volumetric baseline (2 volumes + age + sex),reference,subject,69,0.9064,0.8223,0.9726,,,0.1022,0.913,0.7826,0.8478,-0.0737,-0.1484,-0.0142,0.009,,,,
+"Naive CNN, slice split: slice-level",naive,slice,11328,0.9999,0.9999,1.0,,,0.0069,0.9851,0.9995,0.9923,,,,,,,,
+"Naive CNN, slice split: subject-level",naive,subject,69,1.0,1.0,1.0,,,0.0006,1.0,1.0,1.0,0.0198,0.0,0.0511,0.052,0.0936,0.0274,0.1777,0.0
+"Naive CNN, scan split: scan-level",naive,scan,708,1.0,1.0,1.0,,,0.0025,0.9978,1.0,0.9989,,,,,,,,
+"Naive CNN, scan split: subject-level",naive,subject,69,1.0,1.0,1.0,,,0.0009,1.0,1.0,1.0,0.0198,0.0,0.0511,0.052,0.0936,0.0274,0.1777,0.0
+"Rigorous CNN, subject split: all scans",rigorous,subject,69,0.9802,0.9489,1.0,0.9644,0.0161,0.0656,0.9348,0.8261,0.8804,,,,,0.0737,0.0142,0.1484,0.009
+"Rigorous CNN, subject split: baseline scan only",rigorous,subject,69,0.9773,0.9423,0.9972,0.9657,0.0159,0.0716,0.8913,0.913,0.9022,-0.0028,-0.0198,0.0095,0.759,0.0709,0.0113,0.1484,0.013
+Rigorous CNN trained on baseline scans only,rigorous,subject,69,0.9471,0.8837,0.9887,0.9272,0.0232,0.0929,0.8913,0.7826,0.837,-0.0331,-0.0775,-0.0038,0.008,0.0406,-0.0217,0.1087,0.203

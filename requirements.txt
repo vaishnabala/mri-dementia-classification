@@ -1,0 +1,27 @@
+# Python 3.12.5. Versions as used for the reported results (Windows 11, GTX 1650, CUDA 12.1).
+#
+# 1) PyTorch with CUDA 12.1 (install first, from the PyTorch index):
+#    pip install torch==2.5.1 torchvision==0.20.1 --index-url https://download.pytorch.org/whl/cu121
+# 2) Everything else:
+#    pip install -r requirements.txt
+# 3) Brain extraction (Step 3 only): HD-BET 2.0.1, which pulls in nnunetv2.
+#    pip install hd-bet==2.0.1
+#    Model weights download on first use (release 2.0.0) to ~/hd-bet_params.
+torch==2.5.1
+torchvision==0.20.1
+numpy==2.5.4
+pandas==3.1.2
+scipy==1.18.1
+scikit-learn==1.9.1
+statsmodels==0.15.0
+nibabel==5.5.0
+SimpleITK==2.5.8
+matplotlib==3.11.2
+seaborn==0.13.2
+pillow==13.0.0
+opencv-python-headless==5.1.0.95
+grad-cam==1.5.7
+streamlit==1.68.0
+openpyxl==3.1.5
+xlrd==2.0.2
+requests==2.34.2

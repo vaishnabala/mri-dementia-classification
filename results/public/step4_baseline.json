@@ -1,0 +1,79 @@
+{
+  "all_features": {
+    "n": 69,
+    "n_pos": 46,
+    "auc": 0.9064272211720227,
+    "auc_ci_low": 0.8222826086956522,
+    "auc_ci_high": 0.9726134215500944,
+    "threshold": 0.5,
+    "sensitivity": 0.9130434782608695,
+    "specificity": 0.782608695652174,
+    "balanced_accuracy": 0.8478260869565217,
+    "tn": 18,
+    "fp": 5,
+    "fn": 4,
+    "tp": 42,
+    "auc_per_repeat_mean": 0.9099716446124765,
+    "auc_per_repeat_sd": 0.007873266508471356
+  },
+  "volumes_only": {
+    "n": 69,
+    "n_pos": 46,
+    "auc": 0.8827977315689981,
+    "auc_ci_low": 0.777859168241966,
+    "auc_ci_high": 0.9621928166351607,
+    "threshold": 0.5,
+    "sensitivity": 0.9347826086956522,
+    "specificity": 0.6521739130434783,
+    "balanced_accuracy": 0.7934782608695652,
+    "tn": 15,
+    "fp": 8,
+    "fn": 3,
+    "tp": 43,
+    "auc_per_repeat_mean": 0.8864839319470701,
+    "auc_per_repeat_sd": 0.00730850601974417
+  },
+  "age_sex_only": {
+    "n": 69,
+    "n_pos": 46,
+    "auc": 0.31096408317580343,
+    "auc_ci_low": 0.1786389413988658,
+    "auc_ci_high": 0.4584357277882796,
+    "threshold": 0.5,
+    "sensitivity": 1.0,
+    "specificity": 0.0,
+    "balanced_accuracy": 0.5,
+    "tn": 0,
+    "fp": 23,
+    "fn": 0,
+    "tp": 46,
+    "auc_per_repeat_mean": 0.40708884688090735,
+    "auc_per_repeat_sd": 0.04892078238003175
+  },
+  "odds_ratio_per_sd_full_fit": {
+    "parenchyma_norm": 0.29,
+    "vent_csf_norm": 4.304,
+    "age": 0.652,
+    "sex_male": 0.536
+  },
+  "univariate_auc": {
+    "parenchyma_norm": 0.17202268431001894,
+    "vent_csf_norm": 0.8506616257088847,
+    "age": 0.5,
+    "sex_male": 0.44565217391304346
+  },
+  "feature_means_by_group": {
+    "AD": {
+      "parenchyma_norm": 1458.239,
+      "vent_csf_norm": 48.681,
+      "age": 69.338,
+      "sex_male": 0.413
+    },
+    "HC": {
+      "parenchyma_norm": 1561.3,
+      "vent_csf_norm": 36.145,
+      "age": 69.663,
+      "sex_male": 0.522
+    }
+  }
+}

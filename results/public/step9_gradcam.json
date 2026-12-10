@@ -1,0 +1,134 @@
+{
+  "by_plane": {
+    "axial": {
+      "roi_mass": 0.023,
+      "roi_area": 0.014,
+      "roi_enrichment": 1.722,
+      "brain_mass": 0.545,
+      "brain_area": 0.381,
+      "brain_enrichment": 1.43,
+      "background_mass": 0.455,
+      "share_subjects_roi_enrichment_gt1": 0.971
+    },
+    "coronal": {
+      "roi_mass": 0.015,
+      "roi_area": 0.009,
+      "roi_enrichment": 1.676,
+      "brain_mass": 0.559,
+      "brain_area": 0.4,
+      "brain_enrichment": 1.396,
+      "background_mass": 0.441,
+      "share_subjects_roi_enrichment_gt1": 0.957
+    }
+  },
+  "by_plane_and_outcome": {
+    "axial|FN": {
+      "roi_mass_mean": 0.019,
+      "roi_mass_count": 3.0,
+      "roi_area_mean": 0.014,
+      "roi_area_count": 3.0,
+      "roi_enrichment_mean": 1.388,
+      "roi_enrichment_count": 3.0,
+      "brain_mass_mean": 0.495,
+      "brain_mass_count": 3.0,
+      "background_mass_mean": 0.505,
+      "background_mass_count": 3.0
+    },
+    "axial|FP": {
+      "roi_mass_mean": 0.028,
+      "roi_mass_count": 2.0,
+      "roi_area_mean": 0.014,
+      "roi_area_count": 2.0,
+      "roi_enrichment_mean": 2.083,
+      "roi_enrichment_count": 2.0,
+      "brain_mass_mean": 0.577,
+      "brain_mass_count": 2.0,
+      "background_mass_mean": 0.423,
+      "background_mass_count": 2.0
+    },
+    "axial|TN": {
+      "roi_mass_mean": 0.025,
+      "roi_mass_count": 21.0,
+      "roi_area_mean": 0.014,
+      "roi_area_count": 21.0,
+      "roi_enrichment_mean": 1.867,
+      "roi_enrichment_count": 21.0,
+      "brain_mass_mean": 0.575,
+      "brain_mass_count": 21.0,
+      "background_mass_mean": 0.425,
+      "background_mass_count": 21.0
+    },
+    "axial|TP": {
+      "roi_mass_mean": 0.023,
+      "roi_mass_count": 43.0,
+      "roi_area_mean": 0.014,
+      "roi_area_count": 43.0,
+      "roi_enrichment_mean": 1.658,
+      "roi_enrichment_count": 43.0,
+      "brain_mass_mean": 0.533,
+      "brain_mass_count": 43.0,
+      "background_mass_mean": 0.467,
+      "background_mass_count": 43.0
+    },
+    "coronal|FN": {
+      "roi_mass_mean": 0.013,
+      "roi_mass_count": 3.0,
+      "roi_area_mean": 0.009,
+      "roi_area_count": 3.0,
+      "roi_enrichment_mean": 1.42,
+      "roi_enrichment_count": 3.0,
+      "brain_mass_mean": 0.463,
+      "brain_mass_count": 3.0,
+      "background_mass_mean": 0.537,
+      "background_mass_count": 3.0
+    },
+    "coronal|FP": {
+      "roi_mass_mean": 0.005,
+      "roi_mass_count": 2.0,
+      "roi_area_mean": 0.009,
+      "roi_area_count": 2.0,
+      "roi_enrichment_mean": 0.495,
+      "roi_enrichment_count": 2.0,
+      "brain_mass_mean": 0.614,
+      "brain_mass_count": 2.0,
+      "background_mass_mean": 0.386,
+      "background_mass_count": 2.0
+    },
+    "coronal|TN": {
+      "roi_mass_mean": 0.017,
+      "roi_mass_count": 21.0,
+      "roi_area_mean": 0.009,
+      "roi_area_count": 21.0,
+      "roi_enrichment_mean": 1.813,
+      "roi_enrichment_count": 21.0,
+      "brain_mass_mean": 0.557,
+      "brain_mass_count": 21.0,
+      "background_mass_mean": 0.443,
+      "background_mass_count": 21.0
+    },
+    "coronal|TP": {
+      "roi_mass_mean": 0.015,
+      "roi_mass_count": 43.0,
+      "roi_area_mean": 0.009,
+      "roi_area_count": 43.0,
+      "roi_enrichment_mean": 1.682,
+      "roi_enrichment_count": 43.0,
+      "brain_mass_mean": 0.563,
+      "brain_mass_count": 43.0,
+      "background_mass_mean": 0.437,
+      "background_mass_count": 43.0
+    }
+  },
+  "n_subjects": 69,
+  "outcome_counts": {
+    "TP": 43,
+    "TN": 21,
+    "FN": 3,
+    "FP": 2
+  },
+  "cam_resolution": "layer4 feature map 5x5 upsampled to the input size",
+  "roi_by_plane": {
+    "coronal": "hippocampus",
+    "axial": "lateral ventricles"
+  }
+}

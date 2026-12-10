@@ -1,0 +1,62 @@
+{
+  "protocol": "rigorous",
+  "settings": {
+    "image_size": 160,
+    "amp": false,
+    "batch_size": 64,
+    "lr": 0.0001,
+    "weight_decay": 0.0001,
+    "max_epochs": 30,
+    "patience": 5,
+    "val_fraction": 0.2,
+    "aug_rot_deg": 10,
+    "aug_shift": 0.05,
+    "aug_scale": [
+      0.9,
+      1.1
+    ],
+    "aug_intensity": 0.1,
+    "aug_gamma": [
+      0.8,
+      1.25
+    ],
+    "aug_flip_lr": true
+  },
+  "subject_all_scans": {
+    "n": 69,
+    "n_pos": 46,
+    "auc": 0.9801512287334593,
+    "auc_ci_low": 0.9489366729678639,
+    "auc_ci_high": 1.0,
+    "threshold": 0.5,
+    "sensitivity": 0.9347826086956522,
+    "specificity": 0.8260869565217391,
+    "balanced_accuracy": 0.8804347826086957,
+    "tn": 19,
+    "fp": 4,
+    "fn": 3,
+    "tp": 43,
+    "ci_resampling_unit": "row"
+  },
+  "subject_baseline_scan": {
+    "n": 69,
+    "n_pos": 46,
+    "auc": 0.9773156899810963,
+    "auc_ci_low": 0.94234404536862,
+    "auc_ci_high": 0.997164461247637,
+    "threshold": 0.5,
+    "sensitivity": 0.8913043478260869,
+    "specificity": 0.9130434782608695,
+    "balanced_accuracy": 0.9021739130434783,
+    "tn": 21,
+    "fp": 2,
+    "fn": 5,
+    "tp": 41,
+    "ci_resampling_unit": "row"
+  },
+  "auc_per_repeat": [
+    0.9829867674858223,
+    0.9555765595463138,
+    0.9546313799621928
+  ]
+}
