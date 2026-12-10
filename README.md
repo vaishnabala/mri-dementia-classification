@@ -150,7 +150,7 @@ A short write-up is in [docs/writeup.md](docs/writeup.md).
 HD-BET (Isensee et al., 2019), MNI152NLin2009cAsym template via TemplateFlow, PyTorch/torchvision, SimpleITK, statsmodels, scikit-learn, pytorch-grad-cam.
 
 ## Citation and acknowledgement
-The data used in this project were obtained from the **MIRIAD** database. We thank the MIRIAD investigators for making the data available.
+The data used in this project were obtained from the **MIRIAD** database ([http://miriad.drc.ion.ucl.ac.uk](http://miriad.drc.ion.ucl.ac.uk)). We thank the MIRIAD investigators for making the data available.
 
 **Reference** (as required by the MIRIAD terms of use):
 
