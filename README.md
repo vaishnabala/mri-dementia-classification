@@ -146,8 +146,11 @@ Outputs: public, group-level results in `results/public/` and `figures/`; everyt
 
 A short write-up is in [docs/writeup.md](docs/writeup.md).
 
+## Software
+HD-BET (Isensee et al., 2019), MNI152NLin2009cAsym template via TemplateFlow, PyTorch/torchvision, SimpleITK, statsmodels, scikit-learn, pytorch-grad-cam.
+
 ## Citation and acknowledgement
-This project uses data from **MIRIAD**. We thank the MIRIAD investigators and, above all, the participants and their families who gave their time to make this dataset possible.
+The data used in this project were obtained from the **MIRIAD** database. We thank the MIRIAD investigators for making the data available.
 
 **Reference** (as required by the MIRIAD terms of use):
 
@@ -156,5 +159,3 @@ Malone IB, Cash D, Ridgway GR, Macmanus DG, Ourselin S, Fox NC, Schott JM. MIRIA
 **Acknowledgement** (statement required by the MIRIAD terms of use, reproduced verbatim):
 
 > Data used in the preparation of this article were obtained from the MIRIAD database (http://miriad.drc.ion.ucl.ac.uk). The MIRIAD investigators did not participate in analysis or writing of this report. The MIRIAD dataset is made available through the support of the UK Alzheimer's Society (Grant RF116). The original data collection was funded through an unrestricted educational grant from GlaxoSmithKline (Grant 6GKC).
-
-Other tools: HD-BET (Isensee et al., 2019), MNI152NLin2009cAsym template via TemplateFlow, PyTorch/torchvision, SimpleITK, statsmodels, scikit-learn, pytorch-grad-cam.
