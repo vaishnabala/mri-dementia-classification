@@ -65,4 +65,8 @@ The study has 69 people from one centre, so confidence intervals are wide and th
 Always split by person, and report calibration as well as AUC. On MIRIAD, a correctly evaluated CNN separates moderate Alzheimer's disease from healthy ageing well (AUC about 0.96), better than two simple volumes. The perfect scores from leaky splits do not tell you how the model will do on new patients.
 
 ---
-Data: MIRIAD (Malone et al., *NeuroImage* 2013;70:33-36). The MIRIAD investigators did not take part in this analysis. Code and full methods: see the repository README.
+**Acknowledgement.** Data used in the preparation of this article were obtained from the MIRIAD database (http://miriad.drc.ion.ucl.ac.uk). The MIRIAD investigators did not participate in analysis or writing of this report. The MIRIAD dataset is made available through the support of the UK Alzheimer's Society (Grant RF116). The original data collection was funded through an unrestricted educational grant from GlaxoSmithKline (Grant 6GKC).
+
+**Reference.** Malone IB, Cash D, Ridgway GR, Macmanus DG, Ourselin S, Fox NC, Schott JM. MIRIAD-Public release of a multiple time point Alzheimer's MR imaging dataset. Neuroimage. 2012 Dec 28;70C:33-36 doi:10.1016/j.neuroimage.2012.12.044.
+
+Code and full methods: see the repository README.

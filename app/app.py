@@ -140,6 +140,10 @@ else:
 AD, 23 controls), 708 T1 MRI scans over up to 2 years, one centre. Data are not
 distributed with this project.
 
+**Acknowledgement.** Data used in the preparation of this article were obtained from the MIRIAD database (http://miriad.drc.ion.ucl.ac.uk). The MIRIAD investigators did not participate in analysis or writing of this report. The MIRIAD dataset is made available through the support of the UK Alzheimer's Society (Grant RF116). The original data collection was funded through an unrestricted educational grant from GlaxoSmithKline (Grant 6GKC).
+
+**Reference.** Malone IB, Cash D, Ridgway GR, Macmanus DG, Ourselin S, Fox NC, Schott JM. MIRIAD-Public release of a multiple time point Alzheimer's MR imaging dataset. Neuroimage. 2012 Dec 28;70C:33-36 doi:10.1016/j.neuroimage.2012.12.044.
+
 **Pipeline.** N4 bias correction → HD-BET brain extraction → affine registration to
 MNI152 → intensity normalisation → fixed coronal (hippocampus) and axial (ventricle) slices
 → ResNet18 (ImageNet weights).
