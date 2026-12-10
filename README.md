@@ -147,8 +147,14 @@ Outputs: public, group-level results in `results/public/` and `figures/`; everyt
 A short write-up is in [docs/writeup.md](docs/writeup.md).
 
 ## Citation and acknowledgement
-Malone IB, Cash D, Ridgway GR, Macmanus DG, Ourselin S, Fox NC, Schott JM. MIRIAD - Public release of a multiple time point Alzheimer's MR imaging dataset. *NeuroImage* 2013;70:33-36. [doi:10.1016/j.neuroimage.2012.12.044](https://doi.org/10.1016/j.neuroimage.2012.12.044)
+This project uses data from **MIRIAD**. We thank the MIRIAD investigators and, above all, the participants and their families who gave their time to make this dataset possible.
 
-Data used in the preparation of this work were obtained from the MIRIAD database (http://miriad.drc.ion.ucl.ac.uk). The MIRIAD investigators did not participate in analysis or writing of this report. The MIRIAD dataset is made available through the support of the UK Alzheimer's Society (Grant RF116). The original data collection was funded through an unrestricted educational grant from GlaxoSmithKline (Grant 6GKC).
+**Reference** (as required by the MIRIAD terms of use):
+
+Malone IB, Cash D, Ridgway GR, Macmanus DG, Ourselin S, Fox NC, Schott JM. MIRIAD-Public release of a multiple time point Alzheimer's MR imaging dataset. Neuroimage. 2012 Dec 28;70C:33-36 doi:10.1016/j.neuroimage.2012.12.044. [https://doi.org/10.1016/j.neuroimage.2012.12.044](https://doi.org/10.1016/j.neuroimage.2012.12.044)
+
+**Acknowledgement** (statement required by the MIRIAD terms of use, reproduced verbatim):
+
+> Data used in the preparation of this article were obtained from the MIRIAD database (http://miriad.drc.ion.ucl.ac.uk). The MIRIAD investigators did not participate in analysis or writing of this report. The MIRIAD dataset is made available through the support of the UK Alzheimer's Society (Grant RF116). The original data collection was funded through an unrestricted educational grant from GlaxoSmithKline (Grant 6GKC).
 
 Other tools: HD-BET (Isensee et al., 2019), MNI152NLin2009cAsym template via TemplateFlow, PyTorch/torchvision, SimpleITK, statsmodels, scikit-learn, pytorch-grad-cam.
